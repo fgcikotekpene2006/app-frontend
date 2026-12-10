@@ -1,9 +1,5 @@
-import JoinForm from "@/features/auth/components/join-form";
+import JoinPageClient from "@/features/auth/components/join-page-client";
 
-export default function page() {
-  return (
-    <div>
-      <JoinForm />
-    </div>
-  );
+export default function JoinPage() {
+  return <JoinPageClient />;
 }
