@@ -47,7 +47,7 @@ export default async function apiFetch<T>(
     headers.set("Content-Type", "application/json");
   }
   const url = `${env.NEXT_PUBLIC_API_URL}${path}`;
-
+console.log("API URL:", url);
   let response = await fetch(url, { ...options, headers, credentials: "omit" });
   if (response.status === 401) {
     const {

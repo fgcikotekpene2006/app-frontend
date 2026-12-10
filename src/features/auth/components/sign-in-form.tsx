@@ -27,14 +27,15 @@ export function SignInForm() {
       setIsLoading(true);
       setErrorMessage("");
       const supabase = createClient();
-      const { error } = await supabase.auth.signInWithPassword({
+      const { data, error } = await supabase.auth.signInWithPassword({
         email: values.email,
         password: values.password,
       });
+
       if (error) {
         throw error;
       }
-      router.push("/dashboard");
+      router.push("/join");
       router.refresh();
     } catch (error) {
       setErrorMessage(
