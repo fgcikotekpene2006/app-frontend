@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light;
+
+  --navy: #01168b;
+  --royal: #001ed8;
+  --gold: #fde200;
+  --sidebar: #071c91;
+  --ink: #0b0e14;
+  --ink-soft: #454b5a;
+  --muted: #6a7183;
+
+  --bg: #f3f5fb;
+  --surface: #ffffff;
+  --line: #dde1ee;
+
+  --glass: rgba(255, 255, 255, 0.58);
+  --glass-strong: rgba(255, 255, 255, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.75);
+
+  --ok: #1b7a3e;
+  --warn: #8a6a00;
+  --bad: #b3261e;
+}
+@theme inline {
+  --color-sidebar: var(--sidebar);
+}
+
+.fgc-calendar {
+  --rdp-accent-color: #fde200;
+  --rdp-accent-background-color: #01168b;
+  --rdp-day_button-border-radius: 10px;
+  --rdp-day-width: 40px;
+  --rdp-day-height: 40px;
+
+  background-color: #0b0e14;
+  color: white;
+  padding: 16px;
+  border: 1px solid #292d40;
+  border-radius: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --ink: #eceef5;
+    --ink-soft: #b7bdcc;
+    --muted: #8c93a6;
+
+    --bg: #080b18;
+    --surface: #11152a;
+    --line: #252b45;
+
+    --royal: #7f95ff;
+
+    --glass: rgba(22, 28, 60, 0.52);
+    --glass-strong: rgba(22, 28, 60, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+
+    --ok: #4cc27d;
+    --warn: #e6c24a;
+    --bad: #ff7a70;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --navy: #01168b;
+  --royal: #001ed8;
+  --gold: #fde200;
+  --ink: #0b0e14;
+  --ink-soft: #454b5a;
+  --muted: #6a7183;
+  --bg: #f3f5fb;
+  --surface: #ffffff;
+  --line: #dde1ee;
+  --glass: rgba(255, 255, 255, 0.58);
+  --glass-strong: rgba(255, 255, 255, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.75);
+  --ok: #1b7a3e;
+  --warn: #8a6a00;
+  --bad: #b3261e;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-sidebar: var(--sidebar);
+  --ink: #eceef5;
+  --ink-soft: #b7bdcc;
+  --muted: #8c93a6;
+  --bg: #080b18;
+  --surface: #11152a;
+  --line: #252b45;
+  --royal: #7f95ff;
+  --glass: rgba(22, 28, 60, 0.52);
+  --glass-strong: rgba(22, 28, 60, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --ok: #4cc27d;
+  --warn: #e6c24a;
+  --bad: #ff7a70;
+}

@@ -75,16 +75,14 @@ const eslintConfig = defineConfig([
         {
           "**/*": "KEBAB_CASE",
         },
+        {
+          ignoreWords: ["(public)"],
+        },
       ],
     },
   },
 
-  globalIgnores([
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"]),
 ]);
 
 export default eslintConfig;
