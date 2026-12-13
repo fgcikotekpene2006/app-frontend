@@ -1,5 +1,10 @@
-import SideBar from "@/components/layouts/member-sidebar";
+import CommunityFeed from "@/features/dashboard/components/community-feed";
+import Dashboard from "@/features/dashboard/components/dashboard";
 
 export default function DashboardPage() {
-  <div>page</div>;
+  return (
+    <>
+      <Dashboard />
+    </>
+  );
 }
