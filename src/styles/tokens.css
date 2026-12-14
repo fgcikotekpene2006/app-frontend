@@ -39,28 +39,10 @@
   border-radius: 16px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
+:root[data-theme="light"] {
+}
 
-    --ink: #eceef5;
-    --ink-soft: #b7bdcc;
-    --muted: #8c93a6;
-
-    --bg: #080b18;
-    --surface: #11152a;
-    --line: #252b45;
-
-    --royal: #7f95ff;
-
-    --glass: rgba(22, 28, 60, 0.52);
-    --glass-strong: rgba(22, 28, 60, 0.7);
-    --glass-border: rgba(255, 255, 255, 0.1);
-
-    --ok: #4cc27d;
-    --warn: #e6c24a;
-    --bad: #ff7a70;
-  }
+:root[data-theme="dark"] {
 }
 
 :root[data-theme="light"] {
