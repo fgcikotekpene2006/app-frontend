@@ -1,0 +1,33 @@
+import { AlumniEvent } from "../types";
+export const events: AlumniEvent[] = [
+  {
+    id: 1,
+    month: "DEC",
+    day: "19",
+    year: "2026",
+    category: "Chapter · London",
+    title: "London Chapter Christmas Meet-up",
+    description: "Jollof, carols and a toast to twenty years.",
+    date: "Saturday, 19 December 2026",
+    time: "18:00",
+    location: "Peckham, London",
+    going: 14,
+    maybe: 3,
+    status: "upcoming",
+  },
+  {
+    id: 2,
+    month: "JAN",
+    day: "9",
+    year: "2027",
+    category: "Meeting · Online",
+    title: "Annual General Meeting",
+    description: "Election of class executives and the 2026 financial report.",
+    date: "Saturday, 9 January 2027",
+    time: "11:00",
+    location: "Online (link sent to members)",
+    going: 40,
+    maybe: 12,
+    status: "past",
+  },
+];

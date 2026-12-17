@@ -1,7 +1,10 @@
-import React from 'react'
+import EventsPage from "@/features/events/components/event";
+import React from "react";
 
-export default function page() {
+export default function EventPage() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <EventsPage />
+    </div>
+  );
 }

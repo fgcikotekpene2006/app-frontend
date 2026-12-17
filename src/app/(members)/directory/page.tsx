@@ -1,7 +1,9 @@
-import React from 'react'
+import DirectoryPage from "@/features/directory/components/directory";
 
 export default function page() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <DirectoryPage />
+    </div>
+  );
 }
