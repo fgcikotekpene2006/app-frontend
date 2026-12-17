@@ -1,7 +1,9 @@
-import React from 'react'
+import Gallery from "@/features/gallery/components/gallery";
 
-export default function page() {
+export default function GalleryPage() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <Gallery />
+    </div>
+  );
 }

@@ -1,7 +1,9 @@
-import React from 'react'
+import Businesses from "@/features/businesses/components/businesses";
 
-export default function page() {
+export default function BusinessesPage() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <Businesses />
+    </div>
+  );
 }
