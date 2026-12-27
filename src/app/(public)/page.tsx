@@ -46,7 +46,7 @@ export default function Home() {
           <p className="text-royal mb-3 text-xs font-bold tracking-widest uppercase">
             OUR COMMUNITY
           </p>
-          <h2 className="font-heading text-ink text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-ink-soft text-3xl font-bold sm:text-4xl">
             More than a class. A lifelong connection.
           </h2>
           <p className="text-ink-soft mx-auto mt-5 max-w-2xl leading-8">
@@ -72,7 +72,7 @@ export default function Home() {
             OUR RECENT REUNION
           </p>
 
-          <h2 className="font-heading text-ink text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-ink-soft text-3xl font-bold sm:text-4xl">
             More than a reunion. A lasting impact.
           </h2>
 
@@ -101,7 +101,7 @@ export default function Home() {
               EXPLORE THE NETWORK
             </p>
 
-            <h2 className="font-heading text-ink text-3xl font-bold sm:text-4xl">
+            <h2 className="font-heading text-ink-soft text-3xl font-bold sm:text-4xl">
               Everything that keeps us connected.
             </h2>
 
@@ -128,7 +128,7 @@ export default function Home() {
             OUR CHAPTERS
           </p>
 
-          <h2 className="font-heading text-ink text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-ink-soft text-3xl font-bold sm:text-4xl">
             One alumni family, wherever life takes us.
           </h2>
 
@@ -153,7 +153,7 @@ export default function Home() {
             GETTING STARTED
           </p>
 
-          <h2 className="font-heading text-ink text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-ink-soft text-3xl font-bold sm:text-4xl">
             Becoming part of the family is simple.
           </h2>
 

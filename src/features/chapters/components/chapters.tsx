@@ -5,7 +5,7 @@ import ChapterSidebar from "./ChapterSidebar";
 
 export default function Chapters() {
   return (
-    <main className="mx-auto max-w-7xl px-4 py-10 md:px-8">
+    <main className="">
       <ChaptersHeader />
 
       <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">

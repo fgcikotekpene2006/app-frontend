@@ -1,9 +1,12 @@
 "use client";
 
 import { UserRound, LogOut } from "lucide-react";
-import DashboardRoleSwitcher from "./dashboard-role-switcher";
+import { getRoleLabel } from "@/config/mock-users";
+import { useRolePreview } from "@/stores/role-preview";
 
 export default function DashboardFooter() {
+  const { role } = useRolePreview();
+
   return (
     <footer className="border-line mt-8 flex flex-col gap-4 border-t pt-5 sm:flex-row sm:items-center sm:justify-between">
       <div className="flex items-center gap-3">
@@ -12,14 +15,12 @@ export default function DashboardFooter() {
         </div>
 
         <div>
-          <p className="text-ink text-sm font-semibold">FGC Alumni Member</p>
+          <p className="text-ink text-sm font-semibold">{getRoleLabel(role)}</p>
           <p className="text-ink-soft text-xs">Class of 2006</p>
         </div>
       </div>
 
       <div className="flex items-center gap-3">
-        <DashboardRoleSwitcher />
-
         <a
           href="/profile"
           className="text-royal text-sm font-semibold hover:underline"

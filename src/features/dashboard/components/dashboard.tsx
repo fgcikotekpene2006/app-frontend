@@ -11,7 +11,7 @@ import SidebarSearch from "./sidebar-search";
 import DashboardFooter from "./dashboard-footer";
 export default function Dashboard() {
   return (
-    <main className="bg-background min-h-screen p-6">
+    <main className="bg-background min-h-screen ">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="font-heading text-ink text-3xl font-bold">

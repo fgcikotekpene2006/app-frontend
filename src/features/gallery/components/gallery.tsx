@@ -6,7 +6,7 @@ import GalleryFooter from "./GalleryFooter";
 
 export default function Gallery() {
   return (
-    <main className="mx-auto max-w-7xl px-4 py-10 md:px-8">
+    <main>
       <GalleryHeader />
 
       <section className="border-line bg-surface mt-8 rounded-2xl border p-5">
