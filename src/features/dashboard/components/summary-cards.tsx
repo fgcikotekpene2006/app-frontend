@@ -1,30 +1,55 @@
+"use client";
+
+import Link from "next/link";
+import { useRolePreview } from "@/stores/role-preview";
+
 const summaryItems = [
   {
     title: "Verified members",
     value: "74",
     description: "Directory",
+    href: "/directory",
   },
   {
     title: "Upcoming events",
-    value: "2",
+    value: "1",
     description: "See them",
+    href: "/events",
   },
   {
     title: "My dues status",
     value: "Owing",
     description: "Open dues",
+    href: "/dues",
   },
   {
     title: "Profile complete",
     value: "83%",
     description: "Finish it",
+    href: "/profile",
   },
 ];
 
 export default function SummaryCards() {
+  const { role } = useRolePreview();
+  const items =
+    role === "admin"
+      ? [
+          summaryItems[0],
+          summaryItems[1],
+          summaryItems[2],
+          {
+            title: "Pending approvals",
+            value: "3",
+            description: "Review",
+            href: "/admin",
+          },
+        ]
+      : summaryItems;
+
   return (
     <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-      {summaryItems.map((item) => (
+      {items.map((item) => (
         <article
           key={item.title}
           className="border-line bg-surface rounded-2xl border p-5"
@@ -35,9 +60,12 @@ export default function SummaryCards() {
             {item.value}
           </h2>
 
-          <p className="text-royal mt-1 text-sm font-semibold">
+          <Link
+            href={item.href}
+            className="text-royal mt-1 inline-block text-sm font-semibold"
+          >
             {item.description}
-          </p>
+          </Link>
         </article>
       ))}
     </section>

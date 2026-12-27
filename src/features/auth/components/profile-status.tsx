@@ -1,27 +1,27 @@
 "use client";
-import { useMe } from "../hooks/use-me";
-import { ApiRequestError } from "@/lib/api-client";
+
+import { useState } from "react";
+
+import ProfileHeader from "@/features/profile/components/ProfileHeader";
+import ProfileTabs from "@/features/profile/components/ProfileTabs";
+import ProfilePosts from "@/features/profile/components/ProfilePosts";
+import ProfileDetails from "@/features/profile/components/ProfileDetails";
+import ProfilePrivacy from "@/features/profile/components/ProfilePrivacy";
 
 export default function Profile() {
-  const { data, isPending, error } = useMe();
+  const [activeTab, setActiveTab] = useState("Details");
 
-  if (isPending) {
-    return <div>Loading profile...</div>;
-  }
-
-  if (error instanceof ApiRequestError && error.code === "NOT_FOUND") {
-    return <p>Please complete your membership onboarding</p>;
-  }
-  if (error) {
-    return <p>Unable to load your profile.</p>;
-  }
-
-  if (data?.status === "pending") {
-    return <p>Your membership is awaiting approval.</p>;
-  }
   return (
-    <div>
-      <h1>Welcome {data?.fullName}</h1>
+    <div className="space-y-6">
+      <ProfileHeader />
+
+      <div className="border-line bg-surface overflow-hidden rounded-xl border">
+        <ProfileTabs activeTab={activeTab} setActiveTab={setActiveTab} />
+
+        {activeTab === "Posts" && <ProfilePosts />}
+        {activeTab === "Details" && <ProfileDetails />}
+        {activeTab === "Privacy" && <ProfilePrivacy />}
+      </div>
     </div>
   );
 }
